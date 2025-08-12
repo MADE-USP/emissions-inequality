@@ -68,4 +68,4 @@ dados <- dados %>% mutate(
   top10_receita = top10_receita*100
 )
 saveRDS(dados, "./data/dados_receita.RDS")
-save(dados, file = "dados_receita.RData")
+save(dados, file = "./data/dados_receita.RData")
