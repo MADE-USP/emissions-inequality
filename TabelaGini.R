@@ -2,8 +2,8 @@ library(tidyverse) # Manipulação de dados
 library(PNADcIBGE) # Puxar dados do IBGE
 library(this.path) # Organização de diretórios
 library(logger) # Logger
-source('./utils/IneqFunctions.R')
 setwd(this.dir())
+source('./utils/IneqFunctions.R')
 dirCorrected <- './newPNAD/'
 # Tabela para converter códigos para nomes das UFs ------------------------
 state_lookup <- tribble(
@@ -68,3 +68,4 @@ dados <- dados %>% mutate(
   top10_receita = top10_receita*100
 )
 saveRDS(dados, "./data/dados_receita.RDS")
+save(dados, file = "dados_receita.RData")
